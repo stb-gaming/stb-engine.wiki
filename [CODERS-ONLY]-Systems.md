@@ -4,7 +4,7 @@
 and put the below text in
 ```js
 (()=>{
-	if(STB_EDITOR) {
+	if(Object.hasOwn(globalThis,"STB_EDITOR")) {
 		createSystem({
 			// System ID
 			id:"my-new-system",
@@ -13,7 +13,7 @@ and put the below text in
 			/// System Name
 			title:"An Excelent System",
 			// System Description
-			summary:"Create or import a game system",
+			summary:"This is a sample game system",
 			// In-editor confic
 			settings:{
 				base:`<p>This is a new system</p>`,
@@ -25,7 +25,6 @@ and put the below text in
 
 	// Game Engine Stuff
 	console.info("Hello Engine");
-
 
 })();
 ```
