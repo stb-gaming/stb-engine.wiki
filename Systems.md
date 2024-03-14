@@ -1,0 +1,30 @@
+> Things article is still under construction, so thing are still subject to changes
+## Getting started
+1. First create a [gist](https://gist.github.com/)
+and put the below text in
+```js
+(()=>{
+	if(STB_EDITOR) {
+		createSystem({
+			// System ID
+			id:"my-new-system",
+			//System Icon
+			img:"https://avatars.githubusercontent.com/u/583231",
+			/// System Name
+			title:"An Excelent System",
+			// System Description
+			summary:"Create or import a game system",
+			// In-editor confic
+			settings:{
+				base:`<p>This is a new system</p>`,
+			},
+		});
+		// Initialize Editor Stuff
+		console.info("Hello Editor");
+	}
+
+	// Game Engine Stuff
+	console.info("Hello Engine");
+
+)();
+```
