@@ -26,5 +26,6 @@ and put the below text in
 	// Game Engine Stuff
 	console.info("Hello Engine");
 
-)();
+
+})();
 ```
