@@ -140,3 +140,14 @@ All of the params are optional.
 ```
 
 ## importGist
+STB_EDITOR.importGist("https://url")
+
+## createMenuButton
+```js
+STB_EDITOR.createMenuButton("TEXT TO DISPLAY",function(){})
+```
+
+## createBinding
+```js
+STB_EDITOR.createBinding("Action","Binding")
+```
