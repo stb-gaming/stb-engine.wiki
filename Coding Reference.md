@@ -58,6 +58,13 @@ All of the params are optional.
 		type:"boolean",
 		label:"Hello"
 	},
+	key3:{
+		events:{
+			// runs addEventListener("click",function)
+			click: e=>{
+			}
+		}
+	},
 	"submit":function (data) {
 		console.log(data) // {key1:"the value that was entered",key2:true}
 	}
